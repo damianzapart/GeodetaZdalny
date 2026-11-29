@@ -25,7 +25,7 @@ function endIntro() {
 }
 requestAnimationFrame(tickIntro);
 
-/* ---------- Hero: split title + typer ---------- */
+/* ---------- Hero: split title ---------- */
 document.querySelectorAll('.split').forEach((el) => {
   const text = el.textContent;
   el.textContent = '';
@@ -41,22 +41,6 @@ document.querySelectorAll('.split').forEach((el) => {
 function startHero() {
   document.querySelectorAll('.split').forEach((el, i) => setTimeout(() => el.classList.add('play'), i * 500));
   document.querySelectorAll('.reveal-hero').forEach((el, i) => setTimeout(() => el.classList.add('in'), 300 + i * 250));
-  typer();
-}
-
-const words = ['operaty geodezyjne', 'pliki wsadowe GML / KCD / GIV', 'mapy do celów projektowych', 'inwentaryzacje powykonawcze', 'mapy z projektem podziału'];
-const typerEl = document.getElementById('typer');
-function typer() {
-  let w = 0, i = 0, del = false;
-  (function step() {
-    const word = words[w];
-    i += del ? -1 : 1;
-    typerEl.textContent = word.slice(0, i);
-    let delay = del ? 35 : 70;
-    if (!del && i === word.length) { del = true; delay = 1600; }
-    else if (del && i === 0) { del = false; w = (w + 1) % words.length; delay = 300; }
-    setTimeout(step, delay);
-  })();
 }
 
 /* ---------- Hero: animated contour map ---------- */
