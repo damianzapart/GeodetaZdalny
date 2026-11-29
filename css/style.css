@@ -355,6 +355,33 @@ a { color: var(--primary-dark); }
 .form__row--checkbox { flex-direction: row; gap: .6rem; align-items: flex-start; }
 .form__row--checkbox label { font-weight: 400; font-size: .85rem; line-height: 1.4; }
 .form__row--checkbox input { margin-top: .2rem; }
+.service-picker { border: 0; margin: 0 0 clamp(.5rem, 1.5vh, .9rem); padding: 0; }
+.service-picker legend { font-weight: 600; margin-bottom: .5rem; font-size: .9rem; }
+.service-picker__group { margin-top: .55rem; }
+.service-picker__title { color: var(--primary-dark); font-weight: 700; margin-bottom: .4rem; }
+.service-picker__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: .6rem; }
+.service-tile {
+  position: relative; min-height: 86px;
+  display: flex; flex-direction: column; justify-content: center; align-items: center; gap: .35rem;
+  padding: .7rem .5rem; text-align: center;
+  border: 1px solid #cdd6d0; border-radius: 10px; background: #fff; cursor: pointer;
+  color: var(--text); font-size: .82rem; font-weight: 600; line-height: 1.25;
+  transition: border-color .2s, box-shadow .2s, background .2s, transform .2s;
+}
+.service-tile:hover { border-color: var(--primary); transform: translateY(-2px); }
+.service-tile input {
+  position: absolute; opacity: 0; width: 1px; height: 1px;
+}
+.service-tile:has(input:checked) {
+  border-color: var(--primary); background: rgba(47,191,113,.09);
+  box-shadow: 0 0 0 3px rgba(47,191,113,.13);
+}
+.service-tile:has(input:focus-visible) { outline: 3px solid rgba(47,191,113,.25); outline-offset: 2px; }
+.service-picker.invalid .service-tile { border-color: #c0392b; background: #fdf3f2; }
+.service-tile__icon {
+  width: 32px; height: 32px; display: grid; place-items: center;
+  border-radius: 8px; background: var(--bg-alt); font-size: 1rem;
+}
 .form__status { margin-top: .6rem; font-weight: 600; }
 .form__status:empty { display: none; }
 .form__status.success { color: var(--primary-dark); }
@@ -397,6 +424,7 @@ a { color: var(--primary-dark); }
   }
   .nav.open { display: flex; }
   .form__grid, .gallery, .services { grid-template-columns: 1fr; }
+  .service-picker__grid { grid-template-columns: 1fr; }
   .individual { grid-template-columns: 1fr; }
   .shot { height: 360px; }
   .stat p { font-size: .78rem; }

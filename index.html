@@ -200,19 +200,50 @@
               <label for="phone">Telefon</label>
               <input id="phone" name="phone" type="tel" maxlength="20" autocomplete="tel" pattern="[0-9 +()\-]{7,20}" />
             </div>
-            <div class="form__row">
-              <label for="service">Rodzaj usługi</label>
-              <select id="service" name="service">
-                <option>Operat geodezyjny</option>
-                <option>Pliki wsadowe (GML / KCD / GIV)</option>
-                <option>Mapa do celów projektowych</option>
-                <option>Inwentaryzacja powykonawcza</option>
-                <option>Mapa z projektem podziału</option>
-                <option>Stała współpraca</option>
-                <option>Inne</option>
-              </select>
-            </div>
           </div>
+          <fieldset class="service-picker">
+            <legend>Rodzaj usługi *</legend>
+            <div class="service-picker__group">
+              <p class="service-picker__title">Usługi dla Firmy</p>
+              <div class="service-picker__grid">
+                <label class="service-tile">
+                  <input type="radio" name="service" value="Operaty Geodezyjne" required />
+                  <span class="service-tile__icon">&#128203;</span>
+                  <span>Operaty Geodezyjne</span>
+                </label>
+                <label class="service-tile">
+                  <input type="radio" name="service" value="Pliki Wsadowe" />
+                  <span class="service-tile__icon">&#128190;</span>
+                  <span>Pliki Wsadowe</span>
+                </label>
+                <label class="service-tile">
+                  <input type="radio" name="service" value="Formaty Wynikowe" />
+                  <span class="service-tile__icon">&#128228;</span>
+                  <span>Formaty Wynikowe</span>
+                </label>
+              </div>
+            </div>
+            <div class="service-picker__group">
+              <p class="service-picker__title">Usługi Indywidualne</p>
+              <div class="service-picker__grid">
+                <label class="service-tile">
+                  <input type="radio" name="service" value="Mapy do Celów Projektowych" />
+                  <span class="service-tile__icon">&#128506;</span>
+                  <span>Mapy do Celów Projektowych</span>
+                </label>
+                <label class="service-tile">
+                  <input type="radio" name="service" value="Inwentaryzacja Powykonawcza" />
+                  <span class="service-tile__icon">&#127959;</span>
+                  <span>Inwentaryzacja Powykonawcza</span>
+                </label>
+                <label class="service-tile">
+                  <input type="radio" name="service" value="Mapy z Projektem Podziału" />
+                  <span class="service-tile__icon">&#9986;</span>
+                  <span>Mapy z Projektem Podziału</span>
+                </label>
+              </div>
+            </div>
+          </fieldset>
           <div class="form__row">
             <label for="message">Wiadomość *</label>
             <textarea id="message" name="message" rows="4" required maxlength="3000"></textarea>

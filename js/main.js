@@ -243,8 +243,18 @@ function setStatus(text, type) {
   statusEl.className = `form__status ${type}`;
 }
 
+form.querySelectorAll('input[name="service"]').forEach((radio) => {
+  radio.addEventListener('change', () => {
+    form.querySelector('.service-picker').classList.remove('invalid');
+  });
+});
+
 form.addEventListener('submit', (e) => {
   let valid = true;
+  const servicePicker = form.querySelector('.service-picker');
+  const selectedService = form.querySelector('input[name="service"]:checked');
+  servicePicker.classList.toggle('invalid', !selectedService);
+  if (!selectedService) valid = false;
   form.querySelectorAll('input, select, textarea').forEach((el) => {
     if (el.type === 'hidden' || el.name === '_honey') return;
     const ok = el.checkValidity();
