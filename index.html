@@ -88,7 +88,13 @@
           <p class="section__eyebrow mono">01 / O mnie</p>
           <h2>Damian Zapart</h2>
           <p>Początek współpracy zdalnej z firmami geodezyjnymi sięga ponad sześciu lat temu – od odpowiedzi na ogłoszenia i zapytań do stałych relacji z obecnymi klientami. Główna baza zleceń opiera się na zaufanych firmach, dla których przygotowuję opracowania geodezyjne i nadążam za bieżącymi potrzebami projektu.</p>
-          <p>Współpracę prowadzę etapami i na bieżąco dokumentuję realizowane roboty. Zamówienia z różnych firmuję w oddzielnych zestawieniach, a na koniec miesiąca przekazuje arkusz do akceptacji kosztów i wystawiam fakturę.</p>
+          <p class="process__title mono">Jak wygląda współpraca</p>
+          <ol class="process">
+            <li><span>01</span><div><b>Zlecenie</b><p>Firma przekazuje materiał pomiarowy i zakres opracowania.</p></div></li>
+            <li><span>02</span><div><b>Opracowanie</b><p>Przygotowuję operat, plik wsadowy lub mapę w wymaganym programie i formacie.</p></div></li>
+            <li><span>03</span><div><b>Kontrola i przekazanie</b><p>Sprawdzam kompletność, formaty i przekazuję gotową dokumentację.</p></div></li>
+            <li><span>04</span><div><b>Rozliczenie</b><p>Na koniec miesiąca przekazuję zestawienie zleceń do akceptacji i wystawiam fakturę.</p></div></li>
+          </ol>
           <ul class="checklist">
             <li>Stałe i jednorazowe współprace z firmami geodezyjnymi</li>
             <li>Operaty, pliki wsadowe i mapy wynikowe w PDF, DXF i DWG</li>
@@ -210,47 +216,48 @@
           </div>
           <fieldset class="service-picker">
             <legend>Rodzaj usługi <span class="optional">(opcjonalnie)</span></legend>
-            <div class="service-picker__group">
-              <p class="service-picker__title">Usługi dla Firmy</p>
-              <div class="service-picker__grid">
-                <label class="service-tile">
-                  <input type="radio" name="service" value="Operaty Geodezyjne" />
-                  <span>Operaty Geodezyjne</span>
-                </label>
-                <label class="service-tile">
-                  <input type="radio" name="service" value="Pliki Wsadowe" />
-                  <span>Pliki Wsadowe</span>
-                </label>
-                <label class="service-tile">
-                  <input type="radio" name="service" value="Formaty Wynikowe" />
-                  <span>Formaty Wynikowe</span>
-                </label>
+            <div class="service-picker__columns">
+              <div class="service-picker__group">
+                <p class="service-picker__title">Usługi dla Firmy</p>
+                <div class="service-picker__grid">
+                  <label class="service-tile">
+                    <input type="radio" name="service" value="Operaty Geodezyjne" />
+                    <span>Operaty Geodezyjne</span>
+                  </label>
+                  <label class="service-tile">
+                    <input type="radio" name="service" value="Pliki Wsadowe" />
+                    <span>Pliki Wsadowe</span>
+                  </label>
+                  <label class="service-tile">
+                    <input type="radio" name="service" value="Formaty Wynikowe" />
+                    <span>Formaty Wynikowe</span>
+                  </label>
+                  <label class="service-tile">
+                    <input type="radio" name="service" value="Inne — Usługi dla Firmy" />
+                    <span>Inne</span>
+                  </label>
+                </div>
               </div>
-            </div>
-            <div class="service-picker__group">
-              <p class="service-picker__title">Usługi Indywidualne</p>
-              <div class="service-picker__grid">
-                <label class="service-tile">
-                  <input type="radio" name="service" value="Mapy do Celów Projektowych" />
-                  <span>Mapy do Celów Projektowych</span>
-                </label>
-                <label class="service-tile">
-                  <input type="radio" name="service" value="Inwentaryzacja Powykonawcza" />
-                  <span>Inwentaryzacja Powykonawcza</span>
-                </label>
-                <label class="service-tile">
-                  <input type="radio" name="service" value="Mapy z Projektem Podziału" />
-                  <span>Mapy z Projektem Podziału</span>
-                </label>
-              </div>
-            </div>
-            <div class="service-picker__group">
-              <p class="service-picker__title">Inne</p>
-              <div class="service-picker__grid">
-                <label class="service-tile">
-                  <input type="radio" name="service" value="Inne" />
-                  <span>Inne</span>
-                </label>
+              <div class="service-picker__group">
+                <p class="service-picker__title">Usługi Indywidualne</p>
+                <div class="service-picker__grid">
+                  <label class="service-tile">
+                    <input type="radio" name="service" value="Mapy do Celów Projektowych" />
+                    <span>Mapy do Celów Projektowych</span>
+                  </label>
+                  <label class="service-tile">
+                    <input type="radio" name="service" value="Inwentaryzacja Powykonawcza" />
+                    <span>Inwentaryzacja Powykonawcza</span>
+                  </label>
+                  <label class="service-tile">
+                    <input type="radio" name="service" value="Mapy z Projektem Podziału" />
+                    <span>Mapy z Projektem Podziału</span>
+                  </label>
+                  <label class="service-tile">
+                    <input type="radio" name="service" value="Inne — Usługi Indywidualne" />
+                    <span>Inne</span>
+                  </label>
+                </div>
               </div>
             </div>
           </fieldset>

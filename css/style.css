@@ -341,6 +341,19 @@ a { color: var(--primary-dark); }
 .about { display: grid; grid-template-columns: 3fr 2fr; gap: 3rem; align-items: start; }
 .checklist { list-style: none; margin-top: 1.2rem; display: grid; gap: .5rem; }
 .checklist li::before { content: "\2713"; color: var(--primary); font-weight: 800; margin-right: .6rem; }
+.process__title { color: var(--primary-dark); font-size: .75rem; text-transform: uppercase; letter-spacing: .12em; margin: 1rem 0 .55rem; }
+.process { list-style: none; display: grid; grid-template-columns: repeat(2, 1fr); gap: .55rem; }
+.process li {
+  min-height: 92px; display: grid; grid-template-columns: 38px 1fr; gap: .65rem; align-items: start;
+  padding: .7rem; background: var(--bg-alt); border: 1px solid #dfe7e2; border-radius: 10px;
+}
+.process li > span {
+  width: 38px; height: 38px; display: grid; place-items: center;
+  border-radius: 50%; background: var(--primary-dark); color: #fff;
+  font: 600 .75rem var(--mono);
+}
+.process li b { color: var(--primary-dark); }
+.process li p { font-size: .78rem; line-height: 1.35; color: #5d6b63; }
 .contact-card {
   background: var(--bg); color: var(--light); padding: 2rem; border-radius: var(--radius);
   box-shadow: 0 25px 50px rgba(11,20,16,.25); display: grid; gap: .4rem;
@@ -371,9 +384,10 @@ a { color: var(--primary-dark); }
 .service-picker { border: 0; margin: 0 0 clamp(.5rem, 1.5vh, .9rem); padding: 0; }
 .service-picker legend { font-weight: 600; margin-bottom: .35rem; font-size: .9rem; }
 .service-picker legend .optional { color: var(--muted); font-weight: 400; font-size: .8rem; }
+.service-picker__columns { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
 .service-picker__group { margin-top: .35rem; }
 .service-picker__title { color: var(--primary-dark); font-weight: 700; margin-bottom: .25rem; font-size: .85rem; }
-.service-picker__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: .6rem; }
+.service-picker__grid { display: grid; grid-template-columns: 1fr; gap: .35rem; }
 .service-tile {
   position: relative; min-height: 46px;
   display: flex; justify-content: center; align-items: center;
@@ -434,7 +448,7 @@ a { color: var(--primary-dark); }
   }
   .nav.open { display: flex; }
   .form__grid, .gallery, .services { grid-template-columns: 1fr; }
-  .service-picker__grid { grid-template-columns: 1fr; }
+  .service-picker__columns, .process { grid-template-columns: 1fr; }
   .individual { grid-template-columns: 1fr; }
   .shot { height: 360px; }
   .stat p { font-size: .78rem; }
