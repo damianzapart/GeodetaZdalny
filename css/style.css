@@ -254,6 +254,19 @@ a { color: var(--primary-dark); }
 @keyframes spinRing { to { transform: rotate(360deg); } }
 .formats { display: flex; align-items: center; gap: .4rem; flex-wrap: wrap; position: relative; z-index: 1; }
 .formats__lbl { width: 48px; font-size: .7rem; text-transform: uppercase; letter-spacing: .1em; color: var(--muted); }
+.equipment {
+  position: relative; z-index: 1;
+  display: flex; align-items: center; gap: .7rem;
+  margin-top: .15rem; padding-top: .7rem;
+  border-top: 1px solid rgba(232,242,236,.12);
+}
+.equipment__icon {
+  flex: none; width: 34px; height: 34px; display: grid; place-items: center;
+  border-radius: 50%; border: 1px solid var(--accent);
+  color: var(--accent); font-size: 1.15rem;
+}
+.equipment__label { color: var(--accent); font-size: .65rem; text-transform: uppercase; letter-spacing: .08em; }
+.equipment b { display: block; font-size: .9rem; }
 
 /* Gallery */
 .filters { display: flex; flex-wrap: wrap; gap: .6rem; margin-bottom: 1.2rem; }
